@@ -1,41 +1,142 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pavan Gowda C B | Bio-data</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data | Pavan Gowda C B</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" href="index.html">Pavan<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a class="active" href="biodata.html">Bio-data</a></li><li><a href="contact.html">Contact</a></li></ul>
-  </nav></header>
-  <main class="container page-main">
-    <div class="page-title"><p class="eyebrow">PERSONAL INFORMATION</p><h1>Bio-data</h1><p>A brief overview of my personal and academic background.</p></div>
-    <section class="bio-layout">
-      <div class="bio-intro"><div class="avatar avatar-small">PG</div><h2>Pavan Gowda C B</h2><p>Student · Computer Science and Engineering</p><p class="muted">Seshadripuram Institute of Technology, Mysuru</p></div>
-      <div class="bio-details">
-        <h2>Personal Details</h2>
-        <dl class="details-grid">
-          <dt>Name</dt><dd>Pavan Gowda C B</dd>
-          <dt>Course</dt><dd>Bachelor of Engineering</dd>
-          <dt>Branch</dt><dd>Computer Science and Engineering</dd>
-          <dt>Institution</dt><dd>Seshadripuram Institute of Technology, Mysuru</dd>
-          <dt>Nationality</dt><dd>Indian</dd>
-          <dt>Languages</dt><dd>Kannada, English</dd>
-          <dt>Email</dt><dd><a href="mailto:pavangowdacb1@gmail.com">pavangowdacb1@gmail.com</a></dd>
-        </dl>
-        <h2 class="subheading">Interests &amp; Hobbies</h2>
-        <div class="skill-list"><span>Programming</span><span>Learning Technology</span><span>Cricket</span><span>Problem Solving</span><span>Exploring AI Tools</span></div>
-        <h2 class="subheading">Personal Profile</h2>
-        <p>I am a curious and motivated student who enjoys learning new concepts, improving technical skills and working on practical assignments and projects. I value teamwork, communication and continuous learning.</p>
-      </div>
+
+<header class="navbar">
+    <a href="index.html" class="logo">P<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html" class="active">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-btn">Contact Me ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+    <section class="page-hero reveal">
+        <p class="eyebrow">PERSONAL INFORMATION</p>
+        <h1>My <span class="gradient-text">Bio-data</span></h1>
+        <p>A snapshot of my background, interests and personal details.</p>
     </section>
-    <p class="small-note"></p>
-  </main>
-  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> Pavan Gowda C B</p><p>Bio-data</p></div></footer>
-  <script src="js/script.js"></script>
+
+    <section class="section" style="padding-top:20px">
+
+        <div class="content-card glass-card reveal" style="text-align:center">
+            <div class="profile-icon">PG</div>
+            <h2>Pavan Gowda C B</h2>
+            <p>Computer Science & Engineering Student</p>
+            <p>Seshadripuram Institute of Technology, Mysuru</p>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">01 / BASIC DETAILS</p>
+            <h2>Personal Information</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h3>👤 Full Name</h3>
+                    <p>Pavan Gowda C B</p>
+                </div>
+                <div class="contact-item">
+                    <h3>🎓 Qualification</h3>
+                    <p>B.E. – Computer Science and Engineering (Pursuing)</p>
+                </div>
+                <div class="contact-item">
+                    <h3>🌍 Nationality</h3>
+                    <p>Indian</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📍 Location</h3>
+                    <p>Mysuru, Karnataka, India</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>pavangowdacb1@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>💼 Profession</h3>
+                    <p>Student</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">02 / EDUCATION</p>
+            <h2>Educational Details</h2>
+            <ul>
+                <li>
+                    <strong>Bachelor of Engineering</strong><br>
+                    Computer Science and Engineering<br>
+                    Seshadripuram Institute of Technology, Mysuru<br>
+                    Currently pursuing
+                </li>
+                <br>
+                <li>
+                    <strong>Pre-University Course</strong><br>
+                    Karnataka State Board – 2024<br>
+                    92%
+                </li>
+                <br>
+                <li>
+                    <strong>Secondary School Leaving Certificate</strong><br>
+                    Karnataka State Board – 2022<br>
+                    82.88%
+                </li>
+            </ul>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">03 / LANGUAGES</p>
+            <h2>Languages Known</h2>
+            <div class="skills-grid">
+                <div class="skill">ಕನ್ನಡ Kannada</div>
+                <div class="skill">English</div>
+            </div>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">04 / PERSONAL INTERESTS</p>
+            <h2>Hobbies & Interests</h2>
+            <div class="skills-grid">
+                <div class="skill">💻 Programming</div>
+                <div class="skill">🤖 AI & Technology</div>
+                <div class="skill">🏏 Cricket</div>
+                <div class="skill">🧩 Problem Solving</div>
+                <div class="skill">📚 Learning</div>
+                <div class="skill">🌐 Web Development</div>
+            </div>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">05 / DECLARATION</p>
+            <h2>Declaration</h2>
+            <p>
+                I hereby declare that the information provided above is true
+                and correct to the best of my knowledge and belief.
+            </p>
+            <br>
+            <p><strong>Place:</strong> Mysuru</p>
+            <p><strong>Name:</strong> Pavan Gowda C B</p>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">P<span>.</span></a>
+    <p>Designed & built by Pavan Gowda C B</p>
+    <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>
