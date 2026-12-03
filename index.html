@@ -1,65 +1,240 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio website of Pavan Gowda C B.">
-  <title>Pavan Gowda C B | Home</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pavan Gowda C B - Computer Science Student and Developer Portfolio">
+    <title>Pavan Gowda C B | Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="brand" href="index.html">Pavan<span>.</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a class="active" href="index.html">Home</a></li>
-        <li><a href="resume.html">Resume</a></li>
-        <li><a href="biodata.html">Bio-data</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero container">
-      <div class="hero-copy">
-        <p class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</p>
-        <h1>Hello, I'm <span>Pavan Gowda C B</span></h1>
-        <h2>Computer Science and Engineering Student</h2>
-        <p class="lead">I am interested in software development, problem-solving, cloud technologies and cybersecurity. I enjoy learning new technologies and building useful projects.</p>
-        <div class="button-row">
-          <a class="button" href="resume.html">View My Resume</a>
-          <a class="button button-outline" href="contact.html">Contact Me</a>
-        </div>
-      </div>
-      <div class="profile-card">
-        <div class="avatar" aria-label="Profile image placeholder">PG</div>
-        <h3>Pavan Gowda C B</h3>
-        <p>Computer Science &amp; Engineering</p>
-        <span class="status"><i></i> Open to learning opportunities</span>
-      </div>
-    </section>
+    <div class="loader" id="loader">
+        <div class="loader-circle"></div>
+        <p>Loading Portfolio...</p>
+    </div>
 
-    <section class="section container">
-      <div class="section-heading">
-        <p class="eyebrow">A LITTLE ABOUT ME</p>
-        <h2>Learning, building and growing</h2>
-      </div>
-      <div class="cards three">
-        <article class="info-card"><div class="card-icon">⌘</div><h3>Technology</h3><p>Interested in programming, software development, cloud computing and cybersecurity.</p></article>
-        <article class="info-card"><div class="card-icon">✦</div><h3>Problem Solving</h3><p>Enjoy solving programming challenges and strengthening my data structures and algorithms skills.</p></article>
-        <article class="info-card"><div class="card-icon">↗</div><h3>Projects</h3><p>Building practical projects and exploring how technology can solve real-world problems.</p></article>
-      </div>
-    </section>
+    <header class="navbar">
+        <a href="index.html" class="logo">P<span>.</span></a>
 
-    <section class="cta container">
-      <div><p class="eyebrow">EXPLORE MY PROFILE</p><h2>Want to know more?</h2><p>View my education, technical skills, projects and personal details.</p></div>
-      <a class="button button-light" href="biodata.html">View Bio-data</a>
-    </section>
-  </main>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="contact.html">Contact</a>
+        </nav>
 
-  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> Pavan Gowda C B</p><p>Designed using HTML, CSS and JavaScript</p></div></footer>
-  <script src="js/script.js"></script>
+        <a href="resume.html" class="nav-btn">View Resume ↗</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </header>
+
+    <main>
+        <section class="hero section">
+            <div class="hero-content reveal">
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Computer Science Student | Open to Opportunities
+                </div>
+
+                <p class="eyebrow">HELLO, I'M</p>
+                <h1>Pavan Gowda <span>C B.</span></h1>
+
+                <h2>Building ideas into <span class="gradient-text">digital experiences.</span></h2>
+
+                <p class="hero-description">
+                    I'm a Computer Science student passionate about software
+                    development, Artificial Intelligence, Cloud Computing and
+                    Cybersecurity. I enjoy solving problems and building
+                    meaningful projects with technology.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="resume.html" class="primary-btn">Explore My Resume ↗</a>
+                    <a href="contact.html" class="secondary-btn">Let's Connect</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/Pavan-glitch-lab" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/pavangowdacb/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://www.hackerrank.com/profile/pavancb" target="_blank" rel="noopener noreferrer">HackerRank ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="profile-card">
+                    <div class="profile-icon">PG</div>
+                    <h3>Pavan Gowda C B</h3>
+                    <p>Developer in Progress</p>
+                    <div class="profile-tags">
+                        <span>Python</span>
+                        <span>AI</span>
+                        <span>Web</span>
+                        <span>Cloud</span>
+                    </div>
+                </div>
+
+                <div class="floating-badge badge-one">💻 Coding</div>
+                <div class="floating-badge badge-two">🚀 Creating</div>
+            </div>
+        </section>
+
+        <section class="stats section reveal">
+            <div class="stat-item">
+                <h3>03+</h3>
+                <p>Projects</p>
+            </div>
+            <div class="stat-item">
+                <h3>09+</h3>
+                <p>CGPA / 10</p>
+            </div>
+            <div class="stat-item">
+                <h3>01</h3>
+                <p>Research Paper Accepted</p>
+            </div>
+            <div class="stat-item">
+                <h3>150</h3>
+                <p>Hackathon Team Ranking</p>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <p>A little about my journey, interests and what drives me.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card glass-card reveal">
+                    <span class="card-icon">👨‍💻</span>
+                    <h3>Who I Am</h3>
+                    <p>
+                        I'm a Computer Science and Engineering student at
+                        Seshadripuram Institute of Technology, Mysuru.
+                        I enjoy exploring technology and developing
+                        practical solutions to real-world problems.
+                    </p>
+                </div>
+
+                <div class="about-card glass-card reveal">
+                    <span class="card-icon">🎯</span>
+                    <h3>What I Explore</h3>
+                    <p>
+                        My interests include programming, Data Structures,
+                        Artificial Intelligence, Cloud Computing,
+                        Cybersecurity and software development.
+                    </p>
+                </div>
+
+                <div class="about-card glass-card reveal">
+                    <span class="card-icon">🚀</span>
+                    <h3>My Goal</h3>
+                    <p>
+                        To continuously learn, collaborate with developers
+                        and build impactful technology projects while
+                        growing as a software professional.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY TOOLKIT</p>
+                <h2>Skills & <span class="gradient-text">Technologies</span></h2>
+                <p>Technologies and concepts I'm learning and working with.</p>
+            </div>
+
+            <div class="skills-grid reveal">
+                <div class="skill">🐍 Python</div>
+                <div class="skill">⚙️ C Programming</div>
+                <div class="skill">🧠 Data Structures</div>
+                <div class="skill">🗄️ SQL & DBMS</div>
+                <div class="skill">🌐 HTML & CSS</div>
+                <div class="skill">🔧 Git & GitHub</div>
+                <div class="skill">☁️ Cloud Computing</div>
+                <div class="skill">🤖 Artificial Intelligence</div>
+                <div class="skill">🔐 Cybersecurity</div>
+                <div class="skill">💡 Problem Solving</div>
+            </div>
+        </section>
+
+        <section class="projects section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT I'VE BUILT</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>Some projects where I turn ideas into working solutions.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card glass-card reveal">
+                    <div class="project-number">01</div>
+                    <div class="project-icon">💊</div>
+                    <h3>CareCircle</h3>
+                    <p>
+                        An AI-powered elderly care and medication management
+                        platform designed to support caregivers and improve
+                        elderly well-being.
+                    </p>
+                    <div class="project-tags">
+                        <span>AI</span><span>Web Development</span><span>Healthcare</span>
+                    </div>
+                    <a href="https://carecircle-7m1j.onrender.com" target="_blank" rel="noopener noreferrer" class="project-link">Live Demo ↗</a>
+                    <a href="https://github.com/Pavan-glitch-lab/CareCircle" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-number">02</div>
+                    <div class="project-icon">🛡️</div>
+                    <h3>TrustGuard</h3>
+                    <p>
+                        A risk-aware human oversight framework for improving
+                        the safety and responsible operation of autonomous
+                        AI agents.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span><span>AI Safety</span><span>Research</span>
+                    </div>
+                    <span class="project-link">Research Paper Accepted ↗</span>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-number">03</div>
+                    <div class="project-icon">📊</div>
+                    <h3>Student Result Management</h3>
+                    <p>
+                        A Linux-based student result management system
+                        developed using Bash scripting to manage marks,
+                        grades, results and student records.
+                    </p>
+                    <div class="project-tags">
+                        <span>Linux</span><span>Bash</span><span>Shell Scripting</span>
+                    </div>
+                    <span class="project-link">Academic Project</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta section reveal">
+            <p class="eyebrow">HAVE AN IDEA?</p>
+            <h2>Let's build something <span class="gradient-text">great together.</span></h2>
+            <p>I'm always interested in learning, collaborating and exploring new opportunities.</p>
+            <a href="contact.html" class="primary-btn">Get In Touch ↗</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">P<span>.</span></a>
+        <p>Designed & built by Pavan Gowda C B</p>
+        <p>© <span id="year"></span> All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
