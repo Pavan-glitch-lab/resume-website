@@ -1,36 +1,153 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pavan Gowda C B | Resume</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Pavan Gowda C B</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" href="index.html">Pavan<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a class="active" href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="contact.html">Contact</a></li></ul>
-  </nav></header>
-  <main class="container page-main">
-    <div class="page-title"><p class="eyebrow">MY PROFESSIONAL PROFILE</p><h1>Resume</h1><p>A summary of my education, skills, projects and achievements.</p></div>
-    <div class="resume-toolbar"><button class="button" id="print-resume" type="button">Print / Save as PDF</button></div>
-    <article class="resume-sheet">
-      <div class="resume-header"><div><h2>Pavan Gowda C B</h2><p>Student · Computer Science and Engineering </p></div><div class="resume-contact"><a href="mailto:pavangowdacb1@gmail.com">pavangowdacb1@gmail.com</a><a href="https://www.linkedin.com/in/pavangowdacb/" target="_blank" rel="noopener">LinkedIn Profile</a><a href="https://github.com/Pavan-glitch-lab" target="_blank" rel="noopener">GitHub Profile</a></div></div>
-      <section class="resume-section"><h3>Career Objective</h3><p>Motivated Computer Science and Engineering student seeking opportunities to apply programming and problem-solving skills. Interested in software development, cloud technologies, cybersecurity and artificial intelligence.</p></section>
-      <section class="resume-section"><h3>Education</h3><div class="timeline-item"><div><h4>Bachelor of Engineering – Computer Science and Engineering</h4><p>Seshadripuram Institute of Technology, Mysuru</p></div><span>Pursuing · 9.08CGPA</span></div><div class="timeline-item"><div><h4>Pre-University Course (PUC)</h4><p>Karnataka School Examination and Assessment Board</p></div><span>2024 · 92%</span></div><div class="timeline-item"><div><h4>SSLC</h4><p>Karnataka School Examination and Assessment Board</p></div><span>2022 · 82.88%</span></div></section>
-      <section class="resume-section"><h3>Technical Skills</h3><div class="skill-list"><span>C Programming</span><span>Python</span><span>Data Structures &amp; Algorithms</span><span>SQL</span><span>DBMS</span><span>Object-Oriented Programming</span><span>Git &amp; GitHub</span><span>HTML &amp; CSS</span><span>Problem Solving</span></div></section>
-      <section class="resume-section"><h3>Projects</h3>
-        <div class="project-entry"><h4>CareCircle – Elderly Care and Medication Management Platform</h4><p>Developed a platform concept to support elderly care and medication management. The project focuses on helping users organize care-related information and medication routines.</p><p class="project-links"><a href="https://carecircle-7m1j.onrender.com" target="_blank" rel="noopener">Live Demo</a> · <a href="https://github.com/Pavan-glitch-lab/CareCircle" target="_blank" rel="noopener">Source Code</a></p></div>
-        <div class="project-entry"><h4>TrustGuard – Risk-Aware Human Oversight Framework</h4><p>Worked on a framework that evaluates risk in autonomous AI agent actions and supports human oversight for safer decision-making.</p></div>
-        <div class="project-entry"><h4>Student Result Management System</h4><p>Created a menu-driven result management application using Bash shell scripting, with student records, marksheet generation and result calculations.</p></div>
-      </section>
-      <section class="resume-section"><h3>Achievements &amp; Activities</h3><ul><li>Selected as Google Developer for Education / GeeksforGeeks Campus Mantri (as applicable to current tenure).</li><li>Participated in student hackathons and collaborative technical activities.</li><li>CareCircle project featured among the Top 150 teams in the Catalyst Solo AI Hackathon.</li><li>Research paper on TrustGuard accepted by JRITM .</li></ul></section>
-      <section class="resume-section"><h3>Areas of Interest</h3><p>Software Development · Cloud Computing · Cybersecurity · Artificial Intelligence · Problem Solving</p></section>
-    </article>
-    <p class="small-note"></p>
-  </main>
-  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> Pavan Gowda C B</p><p>Resume</p></div></footer>
-  <script src="js/script.js"></script>
+
+<header class="navbar">
+    <a href="index.html" class="logo">P<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-btn">Contact Me ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+    <section class="page-hero reveal">
+        <p class="eyebrow">MY PROFESSIONAL PROFILE</p>
+        <h1>My <span class="gradient-text">Resume</span></h1>
+        <p>Education, technical skills, projects and achievements.</p>
+        <br>
+        <button class="primary-btn" onclick="window.print()">Download / Print Resume ↓</button>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">INTRODUCTION</p>
+            <h2>Pavan Gowda C B</h2>
+            <p>
+                Computer Science and Engineering student at
+                Seshadripuram Institute of Technology, Mysuru.
+                Passionate about software development, Artificial Intelligence,
+                Cloud Computing and Cybersecurity. Interested in building
+                practical solutions and continuously improving technical skills.
+            </p>
+            <br>
+            <p>
+                Email: <a href="mailto:pavangowdacb1@gmail.com">pavangowdacb1@gmail.com</a>
+            </p>
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/pavangowdacb/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pavangowdacb</a>
+            </p>
+            <p>
+                GitHub:
+                <a href="https://github.com/Pavan-glitch-lab" target="_blank" rel="noopener noreferrer">github.com/Pavan-glitch-lab</a>
+            </p>
+            <p>
+                HackerRank:
+                <a href="https://www.hackerrank.com/profile/pavancb" target="_blank" rel="noopener noreferrer">hackerrank.com/profile/pavancb</a>
+            </p>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+            <ul>
+                <li>
+                    <strong>B.E. – Computer Science and Engineering</strong><br>
+                    Seshadripuram Institute of Technology, Mysuru<br>
+                    Currently pursuing
+                </li>
+                <br>
+                <li>
+                    <strong>Pre-University Course (PUC)</strong><br>
+                    Karnataka State Board – 2024<br>
+                    Percentage: 92%
+                </li>
+                <br>
+                <li>
+                    <strong>SSLC</strong><br>
+                    Karnataka State Board – 2022<br>
+                    Percentage: 82.88%
+                </li>
+            </ul>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">TECHNICAL EXPERTISE</p>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>Programming: C, Python</li>
+                <li>Core Concepts: Data Structures, OOP, Problem Solving</li>
+                <li>Database: SQL, DBMS</li>
+                <li>Web Technologies: HTML, CSS, JavaScript</li>
+                <li>Tools: Git, GitHub, Linux</li>
+                <li>Areas of Interest: AI, Cloud Computing, Cybersecurity</li>
+            </ul>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Projects</h2>
+
+            <h3>01. CareCircle</h3>
+            <p>
+                An elderly care and medication management platform designed
+                to support caregivers through technology and AI-based features.
+            </p>
+            <p>
+                <a href="https://carecircle-7m1j.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                |
+                <a href="https://github.com/Pavan-glitch-lab/CareCircle" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </p>
+            <br>
+
+            <h3>02. TrustGuard</h3>
+            <p>
+                A risk-aware human oversight framework for safer autonomous
+                AI agents. The associated research paper was accepted by JRITM.
+            </p>
+            <br>
+
+            <h3>03. Student Result Management System</h3>
+            <p>
+                A Bash-based Linux application for managing student records,
+                marks, grades, semester results and performance reports.
+            </p>
+        </div>
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">RECOGNITION</p>
+            <h2>Achievements & Activities</h2>
+            <ul>
+                <li>Top 150 teams in the Catalyst Solo AI Hackathon with CareCircle.</li>
+                <li>Selected as GeeksforGeeks Campus Mantri.</li>
+                <li>Research paper accepted by JRITM for TrustGuard.</li>
+                <li>Participated in technical events and collaborative learning activities.</li>
+            </ul>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">P<span>.</span></a>
+    <p>Designed & built by Pavan Gowda C B</p>
+    <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>
