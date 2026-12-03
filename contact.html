@@ -1,27 +1,87 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pavan Gowda C B | Contact</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Pavan Gowda C B</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" href="index.html">Pavan<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a class="active" href="contact.html">Contact</a></li></ul>
-  </nav></header>
-  <main class="container page-main">
-    <div class="page-title"><p class="eyebrow">LET'S CONNECT</p><h1>Contact Me</h1><p>Feel free to connect with me for learning, projects and professional opportunities.</p></div>
-    <div class="cards contact-cards">
-      <a class="info-card contact-card" href="mailto:pavangowdacb1@gmail.com"><div class="card-icon">✉</div><h3>Email</h3><p>pavangowdacb1@gmail.com</p></a>
-      <a class="info-card contact-card" href="https://www.linkedin.com/in/pavangowdacb/" target="_blank" rel="noopener"><div class="card-icon">in</div><h3>LinkedIn</h3><p>Connect with me professionally</p></a>
-      <a class="info-card contact-card" href="https://github.com/Pavan-glitch-lab" target="_blank" rel="noopener"><div class="card-icon">⌘</div><h3>GitHub</h3><p>Explore my projects and repositories</p></a>
-      <a class="info-card contact-card" href="https://www.hackerrank.com/profile/pavancb" target="_blank" rel="noopener"><div class="card-icon">⌁</div><h3>HackerRank</h3><p>View my coding profile</p></a>
-    </div>
-  </main>
-  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> Pavan Gowda C B</p><p>Contact</p></div></footer>
-  <script src="js/script.js"></script>
+
+<header class="navbar">
+    <a href="index.html" class="logo">P<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <a href="resume.html" class="nav-btn">View Resume ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+    <section class="page-hero reveal">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>Get In <span class="gradient-text">Touch</span></h1>
+        <p>Have an idea, opportunity or project? I'd love to hear from you.</p>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+
+        <div class="content-card glass-card reveal">
+            <p class="eyebrow">SAY HELLO</p>
+            <h2>Let's Start a Conversation</h2>
+            <p>
+                I'm always interested in connecting with developers,
+                students, recruiters and technology enthusiasts.
+                Feel free to reach out for collaborations, internships,
+                projects or simply to exchange ideas.
+            </p>
+        </div>
+
+        <div class="contact-grid reveal">
+
+            <div class="contact-item">
+                <h3>📧 Email</h3>
+                <p><a href="mailto:pavangowdacb1@gmail.com">pavangowdacb1@gmail.com</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>💼 LinkedIn</h3>
+                <p><a href="https://www.linkedin.com/in/pavangowdacb/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>💻 GitHub</h3>
+                <p><a href="https://github.com/Pavan-glitch-lab" target="_blank" rel="noopener noreferrer">Explore my GitHub ↗</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>🏆 HackerRank</h3>
+                <p><a href="https://www.hackerrank.com/profile/pavancb" target="_blank" rel="noopener noreferrer">View my profile ↗</a></p>
+            </div>
+
+        </div>
+
+        <div class="cta reveal">
+            <p class="eyebrow">OPEN TO OPPORTUNITIES</p>
+            <h2>Let's create something <span class="gradient-text">meaningful.</span></h2>
+            <p>Every great collaboration starts with a conversation.</p>
+            <a href="mailto:pavangowdacb1@gmail.com?subject=Hello%20Pavan" class="primary-btn">Send Me an Email ↗</a>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">P<span>.</span></a>
+    <p>Designed & built by Pavan Gowda C B</p>
+    <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>
